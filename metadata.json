@@ -1,0 +1,8 @@
+{
+  "name": "PlaySync",
+  "description": "A serverless watch-together platform for synchronized video playback using WebRTC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
